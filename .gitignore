@@ -1,0 +1,13 @@
+# Hasil build Cargo (berlaku untuk semua project di dalam repo ini)
+target/
+
+# File backup dari rustfmt
+**/*.rs.bk
+
+# Debug symbol (Windows/MSVC)
+*.pdb
+
+# Hasil kompilasi langsung dengan rustc (tanpa Cargo)
+*.o
+*.rlib
+*.rmeta
